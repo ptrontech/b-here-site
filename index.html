@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B-here · Un coup de main sur place</title>
+  <meta name="description" content="Publie une mission à distance ou propose tes services près de chez toi. Découvre B-here, par P-TRON TECH.">
+  <link rel="preload" href="files/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="config.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">B-here.</a>
+    <nav>
+      <a href="confidentialite/">Confidentialité</a>
+      <a href="assistance/">Assistance</a>
+    </nav>
+  </header>
+
+  <main class="hero">
+    <section>
+      <h1>Besoin de <br>quelqu’un<br><em>sur place ?</em></h1>
+
+      <p class="intro">
+        Fais visiter un appartement ou déposer un dossier.
+        Tu es dans le coin ? Propose tes services.
+      </p>
+
+      <p class="soon">Les pré-inscriptions ouvrent très bientôt</p>
+
+      <form id="join" method="post" hidden>
+        <h2>Préviens-moi au lancement</h2>
+
+        <div class="fields">
+          <label>
+            E-mail
+            <input id="email" type="email"
+                   autocomplete="email" maxlength="254" required>
+          </label>
+          <label>
+            Ville
+            <input id="city" autocomplete="address-level2"
+                   maxlength="100" required>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>Une ou deux activités</legend>
+          <label>
+            <input id="post" type="checkbox">
+            Je veux publier des missions
+          </label>
+          <label>
+            <input id="work" type="checkbox">
+            Je veux faire des missions
+          </label>
+        </fieldset>
+
+        <label class="agree">
+          <input id="consent" type="checkbox" required>
+          J’accepte que P-TRON TECH utilise mon e-mail, ma ville et mes choix pour me prévenir du lancement de B-here.
+        </label>
+
+        <p class="small">
+          Inscription pour 180 jours.
+          <a href="confidentialite/">Données et désinscription</a>
+        </p>
+
+        <button>Me pré-inscrire</button>
+      </form>
+
+      <p id="status" role="status" tabindex="-1"></p>
+
+      <div id="receipt" hidden>
+        <label>
+          Code de désinscription
+          <input id="code" readonly autocomplete="off">
+        </label>
+
+        <button id="copy" type="button">Copier le code</button>
+
+        <p>
+          Conserve ce code. Si tu étais déjà sur la liste,
+          seul ton premier code reste valable.
+        </p>
+
+        <a href="confidentialite/#retrait">Quitter la liste</a>
+      </div>
+    </section>
+
+    <svg class="map" viewBox="0 0 510 580" aria-hidden="true">
+      <rect width="510" height="580" fill="#eef1e8"/>
+
+      <path fill="#d2e6cb"
+        d="M0 64L150 7l53 126L54 191z
+           M373 339l137-42v198l-99-9z
+           M0 413l76-24 48 191H0z"/>
+
+      <path stroke="#fff" stroke-width="8" fill="none"
+        d="M-5 68L182 0
+           M94 0l212 580
+           M195 0l99 270
+           M301 0l69 201
+           M422 0l-47 580
+           M0 197L510 14
+           M0 274L384 143
+           M-5 371l525-201
+           M-5 452l529-194
+           M0 544l510-177
+           M173 580l337-120
+           M10 312l121 268
+           M287 245l103 335
+           M227 346L39 0"/>
+
+      <path d="M-30 297C200 390 260 40 548 130"
+            fill="none" stroke="#bfdedc" stroke-width="42"/>
+
+      <path d="M-20 518L218 427Q315 390 329 287L381-12
+               M-20 215L525 523M145-10L365 590"
+            stroke="white" fill="none" stroke-width="18"/>
+
+      <path d="M137 416C104 313 273 362 242 261S398 257 361 144"
+            stroke="#12241a" stroke-width="4"
+            stroke-dasharray="4 10"
+            stroke-linecap="round" fill="none"/>
+
+      <g fill="#12241a" stroke="#cdf545" stroke-width="10">
+        <circle cx="137" cy="416" r="15"/>
+        <circle cx="361" cy="144" r="15"/>
+      </g>
+
+      <g class="tags">
+        <rect x="162" y="58" width="270" height="57"
+              rx="29" fill="white"/>
+        <text x="297" y="94">Visiter un appartement</text>
+
+        <rect x="67" y="446" width="228" height="57"
+              rx="29" fill="white"/>
+        <text x="181" y="482">Déposer un dossier</text>
+      </g>
+    </svg>
+  </main>
+
+  <footer>
+    <strong>P-TRON TECH</strong>
+    <a href="confidentialite/">Confidentialité</a>
+    <a href="conditions/">Conditions</a>
+    <a href="assistance/">Assistance</a>
+    <a href="suppression-compte/">Suppression du compte</a>
+    <a href="mentions-legales/">Mentions légales</a>
+  </footer>
+</body>
+</html>

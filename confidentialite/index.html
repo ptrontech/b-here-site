@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confidentialité · B-here</title>
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../config.js"></script>
+  <script defer src="../site.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../">B-here.</a>
+    <a href="../">Accueil</a>
+  </header>
+
+  <main class="page">
+    <h1>Confidentialité</h1>
+
+    <p>
+      Cette page concerne le site de pré-inscription de B-here.
+      La liste est indépendante des comptes de l’application.
+    </p>
+
+    <h2>Pourquoi ces informations ?</h2>
+
+    <p>
+      Avec ton accord, P-TRON TECH utilise ton e-mail, ta ville
+      et les activités choisies pour t’avertir du lancement.
+      Ces trois informations sont nécessaires pour rejoindre la liste.
+      Nous enregistrons aussi la date, le texte et la version de ton accord.
+    </p>
+
+    <p>
+      La liste est hébergée sur Supabase.
+      Seule l’équipe habilitée y accède.
+      GitHub Pages héberge ce site et journalise les adresses IP
+      pour la sécurité.
+      Nous n’ajoutons aucun traceur publicitaire.
+    </p>
+
+    <h2>Durées et droits</h2>
+
+    <p>
+      Ton inscription expire après 180 jours.
+      La purge horaire retire les inscriptions expirées et les
+      compteurs anti-abus de plus de 24 heures.
+      Ces compteurs utilisent une empreinte de ton e-mail.
+      Nous gardons aussi une empreinte de ton code jusqu’au retrait
+      ou à l’expiration.
+    </p>
+
+    <p>
+      Pour accéder à tes données, les rectifier, demander leur
+      effacement, leur limitation ou leur portabilité, consulte
+      <a href="../assistance/">l’assistance</a>.
+      Tu peux aussi saisir l’autorité de protection des données compétente.
+    </p>
+
+    <h2 id="retrait">Quitter la liste</h2>
+
+    <p>
+      Retire ton accord à tout moment avec l’e-mail et le code
+      de ta première inscription.
+      Code perdu ?
+      <a href="../assistance/">Contacter l’équipe</a>.
+    </p>
+
+    <p class="soon">Les pré-inscriptions ouvrent très bientôt</p>
+
+    <form id="leave" method="post" hidden>
+      <label>
+        E-mail
+        <input id="email" type="email" autocomplete="email"
+               maxlength="254" required>
+      </label>
+
+      <label>
+        Code de désinscription
+        <input id="token"
+               autocomplete="off"
+               spellcheck="false"
+               autocapitalize="none"
+               pattern="[a-fA-F0-9]{64}"
+               title="Les 64 caractères du code"
+               required>
+      </label>
+
+      <button>Me désinscrire</button>
+    </form>
+
+    <p id="status" role="status" tabindex="-1"></p>
+  </main>
+
+  <footer>
+    <strong>P-TRON TECH</strong>
+    <a href="../confidentialite/">Confidentialité</a>
+    <a href="../conditions/">Conditions</a>
+    <a href="../assistance/">Assistance</a>
+    <a href="../suppression-compte/">Suppression du compte</a>
+    <a href="../mentions-legales/">Mentions légales</a>
+  </footer>
+</body>
+</html>
