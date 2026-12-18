@@ -7,12 +7,20 @@
 
   const $ = id => document.getElementById(id);
 
-  if (contact) {
+  const addressForSupport = typeof contact === 'string' ? contact.trim() : '';
+  if (/^[^\s@?#%]+@[^\s@?#%]+\.[^\s@?#%]+$/.test(addressForSupport)) {
     for (const el of document.querySelectorAll('[data-contact]')) {
       const link = document.createElement('a');
-      link.textContent = contact;
-      link.href = 'mailto:' + contact;
+      link.textContent = addressForSupport;
+      link.href = 'mailto:' + addressForSupport;
+      if (el.hasAttribute('data-deletion')) {
+        link.href += '?subject=' + encodeURIComponent('Suppression de mon compte B-here') +
+          '&body=' + encodeURIComponent('Je demande la suppression de mon compte B-here et des données associées.');
+      }
       el.replaceChildren(link);
+    }
+    for (const el of document.querySelectorAll('[data-deletion-info]')) {
+      el.hidden = false;
     }
   }
 
